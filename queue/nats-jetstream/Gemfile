@@ -1,0 +1,4 @@
+source 'https://rubygems.org'
+
+gem 'nats-pure', '~> 2.4'
+gem 'json', '~> 2.7'

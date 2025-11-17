@@ -1,0 +1,4 @@
+source 'https://rubygems.org'
+
+gem 'rdkafka', '~> 0.15'
+gem 'json', '~> 2.7'
